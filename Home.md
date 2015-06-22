@@ -1,4 +1,4 @@
-Welcome to the Dice Butler wiki!
+Thanks for your interest in Dice Butler!
 
 This is a cooperative project between Jeff Ferguson and Bill Stansbury. We are learning Javascript and brushing up on HTML & CSS while trying to make a DM/player aid for [Pathfinder](http://paizo.com/pathfinderRPG).
 
